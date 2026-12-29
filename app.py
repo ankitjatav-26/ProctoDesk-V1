@@ -765,7 +765,7 @@ class Handler(BaseHTTPRequestHandler):
                         is_url,
                         opts
                     ),
-                    daemon=True
+                    daemon=False
                 )
 
                 try:
